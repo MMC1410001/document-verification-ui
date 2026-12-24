@@ -1,0 +1,11 @@
+
+
+services:
+  vat-verifier:
+    build: .
+    container_name: vat_verifier_app
+    ports:
+      - "8503:8503"
+    volumes:
+      - .:/app
+    restart: unless-stopped
